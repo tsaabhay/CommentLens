@@ -1,0 +1,52 @@
+/* Dashboard styles. All charts also have text values. */
+.stMainBlockContainer {max-width:1190px; padding-top:3.6rem; padding-bottom:3.5rem}
+.stApp header[data-testid="stHeader"] {background:transparent}
+.lens, .lens * {box-sizing:border-box}
+.lens {font: 15px/1.48 system-ui, sans-serif; color:#202A37; font-variant-numeric:tabular-nums}
+.lens .identity {display:flex; align-items:center; gap:13px; margin:0 0 2px}
+.lens .mark {width:43px; height:43px; background:#c6333e; display:flex; align-items:center; justify-content:center; gap:3px; border-radius:12px}
+.lens .mark i {background:white; width:4px; border-radius:3px}
+.lens .brand {font-size:28px; font-weight:790; letter-spacing:-1.4px; line-height:1.18}
+.lens .meta {font-size:13px; color:#586576}
+.lens .eyebrow {font-size:11px; font-weight:740; letter-spacing:1.3px; color:#5c6678; text-transform:uppercase}
+.lens .stats {display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:5px 0 16px}
+.lens .panel {border:1px solid #E1E4E6; background:#fff; border-radius:16px; padding:20px 22px}
+.lens .stats .panel {padding:17px 21px}
+.lens .big {font-weight:720; font-size:clamp(23px,2.2vw,34px); letter-spacing:-1px; line-height:1.35; margin:5px 0}
+.lens .stat {font-size:12px; color:#596679}
+.lens .grid {display:grid; grid-template-columns:1.45fr 1fr; gap:16px}
+.lens .title {font-size:18px; letter-spacing:-.4px; font-weight:720; margin-bottom:2px; line-height:1.4}
+.lens .row {display:grid; grid-template-columns:minmax(0,1.5fr) minmax(30px,1fr) minmax(53px,auto); gap:14px; align-items:center; font-size:13px; margin:15px 0 0}
+.lens .name {overflow:hidden; white-space:nowrap; text-overflow:ellipsis}
+.lens .track {height:9px; background:#f1f2f4; border-radius:4px; overflow:hidden}
+.lens .fill {height:100%; background:#334B7B; border-radius:4px}
+.lens .row:first-of-type .fill {background:#c6333e}
+.lens .row strong {text-align:right}
+.lens .donut {width:145px; height:145px; margin:16px auto; border-radius:50%; display:flex; align-items:center; justify-content:center}
+.lens .hole {height:103px; width:103px; border-radius:50%; background:white; display:flex; flex-direction:column; align-items:center; justify-content:center}
+.lens .hole b {font-size:25px; letter-spacing:-1px; line-height:1.2}
+.lens .legend {display:flex; align-items:center; gap:8px; margin-top:7px; font-size:13px}
+.lens .legend i {width:10px; height:10px; border-radius:50%}
+.lens .legend b {margin-left:auto}
+.lens .legend span {min-width:52px; text-align:right; color:#5c6678}
+.lens .note {margin-top:16px; padding:14px 19px; border-left:4px solid #C6333E; background:#F6EDEE; border-radius:0 12px 12px 0; font-size:14px; overflow-wrap:anywhere}
+.lens .topics {display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+.lens .topics .panel {padding:18px}
+.lens .topics .meta {margin:6px 0 12px}
+.lens .topics .advice {font-size:14px}
+@media(max-width:850px) {
+ .lens .grid, .lens .topics {grid-template-columns:1fr}
+ .lens .stats {grid-template-columns:1fr 1fr}
+ .lens .stats .panel {padding:14px}
+ .lens .panel {padding:16px}
+ .lens .row {gap:8px}
+ .lens .big {overflow-wrap:anywhere}
+}
+@media(max-width:520px) {
+ .lens .row {grid-template-columns:1fr 58px}
+ .lens .row .track {display:none}
+ .lens .row .name {white-space:normal}
+ .lens .stats {gap:8px}
+ .lens .eyebrow {font-size:10px;letter-spacing:.8px}
+ .lens .brand {font-size:24px}
+}
